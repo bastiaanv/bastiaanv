@@ -63,11 +63,11 @@ I'm a community member of the [Open-Source Automated Insulin Delivery](https://o
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript             124 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   24.09 %
-Swift                  117 hrs 19 mins       █████▓░░░░░░░░░░░░░░░░░░░   22.72 %
-C#                     83 hrs 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.23 %
-Other                  27 hrs 32 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.33 %
-Markdown               22 hrs 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 %
+TypeScript             122 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   23.71 %
+Swift                  117 hrs 19 mins       █████▓░░░░░░░░░░░░░░░░░░░   22.66 %
+C#                     85 hrs 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.57 %
+Other                  27 hrs 52 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.38 %
+YAML                   23 hrs 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 %
 ```
 
 <!--END_SECTION:waka-->
